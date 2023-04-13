@@ -20,4 +20,4 @@ http://你的域名/index.php?in=pc
 为什么所有文件都不能用记事本修改?
 因为X1采用的是utf8格式，用记事本修改的话，他会强制在文件的头部加三个看不见的字符+bom头，这会损坏文件，导致网站运行不正常。你可以选择 Dreamweaver 或 EditPlus 或 Notepad等编辑器修改，就是不能用记事本修改
 常用的目录有哪些?
-![image](https://user-images.githubusercontent.com/57640183/231828622-b216a195-8ae9-494e-927f-1fd5c37e6dd3.png)
+!https://user-images.githubusercontent.com/57640183/231828622-b216a195-8ae9-494e-927f-1fd5c37e6dd3.png!
