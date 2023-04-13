@@ -1,0 +1,45 @@
+<pre><code>x1  网站部署目录
+├─application           应用目录（模块也在此目录）
+│  ├─admin              核心后台程序目录（不包括模块与插件）
+│  ├─bbs                论坛模块（如果安装了就有）
+│  ├─cms                cms模块
+│  ├─ ...               其它模块省略
+│  ├─common             公共模块目录
+│  │  ├─ ...
+│  │  ├─hook            钩子安装目录
+│  │  ├─ ...            
+│  │  ├─upgrade         数据库的升级或者程序系统的升级存放文件目录
+│  │  ├─view            标签碎片模板
+│  │  └─ ...            
+│  ├─extra              
+│  ├─index              核心前台程序目录。比如登录、支付相关（不包括模块与插件）
+│  ├─install            系统手册安装目录（安装后可删、默认不删）
+│  ├─member             核心会员中心目录（不包括模块与插件的）
+│  ├─command.php        命令行工具配置文件
+│  ├─common.php         应用公共（函数）文件
+│  ├─config.php         应用（公共）配置文件
+│  ├─database.php       数据库配置文件
+│  ├─tags.php           应用行为扩展定义文件
+│  └─route.php          路由配置文件
+│  └─routemy.php        路由配置扩展文件
+├─extend                扩展类库目录
+├─plugins               应用市场下载的插件存放目录
+├─public                系统用的图、js、css附加等都在此目录下
+│  ├─static             系统所有用到的图、js、css等静态资源都在这个目录
+│  ├─uploads            附件上传目录
+├─runtime               缓存目录
+│  ├─bakfile            系统升级后把替换的文件全备份到这个目录
+│  ├─cache              系统缓存
+│  ├─log                系统日志
+│  ├─mysql_bak          数据库备份目录
+│  ├─temp               模板缓存目录
+│  ├─client_upgrade_edition.php  系统升级日志
+├─template              模板目录
+│  ├─admin_style        后台模板目录
+│  ├─index_style        前台模板目录
+│  ├─member_style       会员中心模板目录
+├─thinkphp              框架系统目录
+├─vendor                扩展类库目录
+├─admin.php             后台入口文件
+├─index.php             前台首页入口文件
+├─member.php            会员中心入口文件</code></pre>
